@@ -1,0 +1,11 @@
+:root { --bg:#0b1021; --fg:#e7ecff; --panel:#161b2f; --accent:#7aa2ff; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, sans-serif; background: var(--bg); color: var(--fg); }
+header { padding: 1rem 1.5rem; border-bottom: 1px solid #2a3050; }
+h1 { margin:0; font-size: 1.3rem; }
+main { display: grid; gap: 1rem; padding: 1rem; max-width: 1000px; margin: 0 auto; }
+section { background: var(--panel); padding: 1rem; border-radius: 12px; }
+label { margin-right: 1rem; }
+textarea { width:100%; background:#0e1328; color:var(--fg); border:1px solid #2a3050; border-radius:8px; padding:.5rem; }
+button { background: var(--accent); color: #07122e; border:none; padding:.5rem .75rem; border-radius: 8px; cursor: pointer; font-weight:600; }
+pre { background:#0e1328; padding:.75rem; border-radius:8px; overflow:auto; }

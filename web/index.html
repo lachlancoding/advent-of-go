@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Advent of [Go]de</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<header>
+    <h1>Advent of Go</h1>
+</header>
+
+
+<main>
+    <section id="controls">
+        <label>Year <select id="year"></select></label>
+        <label>Day <select id="day"></select></label>
+        <label>Part
+            <select id="part">
+                <option value="1">1</option>
+                <option value="2">2</option>
+            </select>
+        </label>
+        <button id="loadInput">Load input</button>
+</section>
+
+
+<section>
+    <textarea id="input" placeholder="Paste puzzle input or click Load input" rows="10"></textarea>
+    <button id="run">Run</button>
+</section>
+
+
+<section id="results">
+    <div><strong>Answer:</strong> <span id="answer">—</span></div>
+    <div><strong>Time:</strong> <span id="time">—</span></div>
+    <div><strong>Execution ID:</strong> <span id="executionId">—</span></div>
+    <div><strong>Status:</strong> <span id="status">—</span></div>
+    <pre id="logs"></pre>
+</section>
+
+<section id="stepControls" style="display: none;">
+    <h3>Step Navigation</h3>
+    <div>
+        <button id="prevStep" disabled>← Previous</button>
+        <span id="stepInfo">Step 0 of 0</span>
+        <button id="nextStep" disabled>Next →</button>
+    </div>
+    <div>
+        <button id="firstStep" disabled>First</button>
+        <button id="lastStep" disabled>Last</button>
+        <button id="currentStep" disabled>Current</button>
+    </div>
+</section>
+
+<section id="stateInfo" style="display: none;">
+    <h3>Current State</h3>
+    <div><strong>Step:</strong> <span id="currentStepNum">—</span></div>
+    <div><strong>Name:</strong> <span id="stateName">—</span></div>
+    <div><strong>Message:</strong> <span id="stateMessage">—</span></div>
+    <div><strong>Data:</strong></div>
+    <pre id="stateData"></pre>
+</section>
+</main>
+
+
+<script src="/app.js"></script>
+</body>
+</html>
